@@ -12,7 +12,7 @@
 ## 🇷🇺 Ключевые возможности
 
 * **Свобода выбора ИИ:** Подключайте любую языковую модель — от облачных флагманов (DeepSeek, OpenRouter, OpenAI) до полностью автономных нейросетей на вашей видеокарте (Ollama, LM Studio). Все ключи и настройки хранятся исключительно на вашем устройстве.
-* **Компьютерное зрение (`Ctrl + V`):** Мгновенная вставка скриншотов из буфера обмена. Анализируйте графики, финансовые отчеты, балансы кошельков и документы в один клик.
+* **Компьютерное зрение (`Ctrl + V`):** Мгновенная вставка скриншотов из буфера обмена. При подключении мультимодальной модели (с поддержкой Vision) анализируйте графики, финансовые отчеты, балансы кошельков и документы в один клик.
 * **Рыночная аналитика в реальном времени:**
   * Прямой доступ к котировкам российских акций Московской биржи (MOEX).
   * Актуальные курсы криптовалют в режиме реального времени.
@@ -60,7 +60,7 @@
 **CYBER-TERMINAL** is a native cyberpunk desktop AI shell for Windows 10/11 designed for local-first privacy, real-time market analytics, and direct interaction with cloud or local LLMs.
 
 * **Any LLM Provider:** Supports DeepSeek, OpenRouter, OpenAI-compatible APIs, and local models (Ollama / LM Studio).
-* **Clipboard Vision (`Ctrl + V`):** Paste screenshots directly into the terminal to analyze charts, reports, and documents.
+* **Clipboard Vision (`Ctrl + V`):** Paste screenshots directly into the terminal to analyze charts, reports, and documents (requires a Vision-capable multimodal model).
 * **Live Market Data & Search:** Built-in tools for MOEX stocks, real-time crypto prices, and web search.
 * **Local Vault & Voice TTS:** Persistent local storage for notes/portfolios and real-time voice synthesis.
 * **Portable Windows Build:** Download `CyberTerminal1.0.rar` from **[Releases](https://mustangct.github.io/cyber-terminal/)** — no Python installation required.
