@@ -432,5 +432,23 @@
       }, 2000);
     }
   </script>
+<script>
+  fetch('https://api.github.com/repos/mustangCT/cyber-terminal/releases')
+    .then(res => res.json())
+    .then(releases => {
+      let totalDownloads = 0;
+      releases.forEach(release => {
+        if (release.assets) {
+          release.assets.forEach(asset => {
+            totalDownloads += asset.download_count;
+          });
+        }
+      });
+      document.getElementById('dl-counter').textContent = ` • [ СКАЧИВАНИЙ: ${totalDownloads} ]`;
+    })
+    .catch(() => {
+      // Если GitHub API временно недоступен, строка останется чистой без ошибок
+    });
+</script>
 </body>
 </html>
