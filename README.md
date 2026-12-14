@@ -68,5 +68,14 @@
 ## 🤝 Поддержка проекта
 https://mustangct.github.io/cyber-terminal/
 
-Проверено: https://online834.drweb.com/cache/?i=1fe5211f5e29ae9578e6e8a53e032851
-Проверено: 
+## 🛡️ Проверка безопасности (Dr.Web)
+
+Оба исполняемых файла сборки проверены антивирусом **Dr.Web** — угроз не обнаружено:
+
+* **`CyberTerminal 1.0.exe`** (MD5: `6ca888d8ab369c9488165344de219963`)
+* **`core.exe`** (MD5: `37fa735955da9607bd609f9fca88b6fb`)
+
+| Проверка лаунчера (`CyberTerminal 1.0.exe`) | Проверка ядра (`core.exe`) |
+| :---: | :---: |
+| ![Dr.Web Launcher](drweb_launcher.jpg) | ![Dr.Web Core](drweb_core.png) |
+
