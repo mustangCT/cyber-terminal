@@ -64,10 +64,9 @@
 * **Live Market Data & Search:** Built-in tools for MOEX stocks, real-time crypto prices, and web search.
 * **Local Vault & Voice TTS:** Persistent local storage for notes/portfolios and real-time voice synthesis.
 * **Portable Windows Build:** Download `CyberTerminal1.0.rar` from **[Releases](https://mustangct.github.io/cyber-terminal/)** — no Python installation required.
-
 ---
-
 ## 🤝 Поддержка проекта
 https://mustangct.github.io/cyber-terminal/
-Если терминал оказался полезным, поддержать разработку можно на официальном сайте:  
-👉 **https://mustangct.github.io/cyber-terminal/**
+
+Проверено: https://online834.drweb.com/cache/?i=1fe5211f5e29ae9578e6e8a53e032851
+Проверено: 
