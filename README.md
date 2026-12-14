@@ -2,7 +2,7 @@
 
 > **Autonomous Neural Shell** — локальный десктоп-интерфейс для прямой работы с искусственным интеллектом, финансовой аналитикой и персональной базой данных. Создан для тех, кто ценит приватность, скорость и полный контроль над своими инструментами без привязки к закрытым экосистемам.
 
-🌐 **Официальный сайт и донаты:** https://mustangct.github.io/cyber-terminal/  
+🌐 **Официальный сайт** https://mustangct.github.io/cyber-terminal/  
 📦 **Скачать сборку (Windows x86/x64):** https://mustangct.github.io/cyber-terminal/
 
 ![CYBER-TERMINAL Interface](screen.png)
