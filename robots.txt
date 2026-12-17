@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mustangct.github.io/cyber-terminal/sitemap.xml
