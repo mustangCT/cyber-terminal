@@ -33,7 +33,7 @@
     "priceCurrency": "RUB"
   },
   "description": "Автономный десктопный ИИ-терминал для Windows с поддержкой DeepSeek, OpenRouter, Ollama, аналитикой MOEX и локальным сейфом данных.",
-  "softwareVersion": "1.0",
+  "softwareVersion": "1.1",
   "url": "https://mustangct.github.io/cyber-terminal/"
 }
 </script>
@@ -343,7 +343,7 @@
   <header>
     <div class="container nav">
       <div class="logo">// CYBER-TERMINAL</div>
-      <div class="status-badge">BUILD v1.0 // WINDOWS x86/x64</div>
+      <div class="status-badge">BUILD v1.1 // WINDOWS x86/x64</div>
     </div>
   </header>
 
@@ -357,8 +357,8 @@
       </p>
       <div class="cta-group">
         <!-- Замените # на прямую ссылку на архив релиза (например, с GitHub Releases) -->
-        <a href="https://github.com/mustangCT/cyber-terminal/releases/download/v1.0/CyberTerminal1.0.rar" class="btn-primary">
-          [ СКАЧАТЬ РЕЛИЗ v1.0 (.RAR) ]
+        <a href="https://github.com/mustangCT/cyber-terminal/releases/download/v1.1/CyberTerminal_1.1.zip">
+          [ СКАЧАТЬ РЕЛИЗ v1.1 (.ZIP) ]
         </a>
         <a href="#support" class="btn-secondary">[ ПОДДЕРЖАТЬ ПРОЕКТ ]</a>
       </div>
@@ -405,30 +405,47 @@
       </div>
     </section>
 
-<!-- АНОНС ВЕРСИИ 1.1 -->
+<!-- ОБНОВЛЕНИЕ ВЕРСИИ 1.1 -->
 <div style="margin: 40px 0; padding: 25px; background: rgba(0, 243, 255, 0.03); border: 1px solid rgba(0, 243, 255, 0.35); border-left: 4px solid var(--cyan, #00f3ff);">
   <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 16px;">
-    <h2 style="color: var(--cyan, #00f3ff); font-size: 18px; margin: 0; letter-spacing: 1.5px;">// ROADMAP: В РАЗРАБОТКЕ (ВЕРСИЯ 1.1)</h2>
-    <span style="font-size: 12px; color: #05080a; background: var(--cyan, #00f3ff); padding: 3px 8px; font-weight: bold;">COMING SOON</span>
+    <h2 style="color: var(--cyan, #00f3ff); font-size: 18px; margin: 0; letter-spacing: 1.5px;">// ОБНОВЛЕНИЕ v1.1 — GHOST MODE, RAG-ПАМЯТЬ И ГОЛОСОВОЙ ВВОД</h2>
+    <span style="font-size: 12px; color: #05080a; background: var(--cyan, #00f3ff); padding: 3px 8px; font-weight: bold;">RELEASED</span>
   </div>
   
   <p style="color: #b0c4de; font-size: 14px; margin-bottom: 18px; line-height: 1.5;">
-    Для обновления <strong>CYBER-TERMINAL v1.1</strong> уже реализованы три крупных функциональных улучшения, делающих работу с системой быстрее и информативнее:
+    Масштабное обновление функциональности терминала при сохранении полной автономности, аппаратного шифрования ключей (<strong>Windows DPAPI</strong>) и минимального расхода токенов:
   </p>
 
-  <div style="display: flex; flex-direction: column; gap: 14px; font-size: 14px; line-height: 1.6; color: #d0e0f0;">
+  <div style="display: flex; flex-direction: column; gap: 12px; font-size: 14px; line-height: 1.6; color: #d0e0f0;">
     <div style="padding: 12px; background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(0, 243, 255, 0.15);">
-      <strong style="color: var(--cyan, #00f3ff);">01. Призрачный режим (Ghost Mode):</strong> сворачивание окна в системный трей рядом с часами и мгновенный вызов поверх всех приложений (включая игры и браузеры) по глобальной горячей клавише <code style="color: #fff; background: rgba(0,243,255,0.15); padding: 2px 6px;">Alt + Space</code> с полупрозрачным HUD-эффектом и быстрым скрытием по <code style="color: #fff; background: rgba(0,243,255,0.15); padding: 2px 6px;">Alt + Space</code>.
+      <strong style="color: var(--cyan, #00f3ff);">01. Призрачный режим (Alt + Space):</strong> сворачивание в трей рядом с часами и мгновенный вызов полупрозрачного HUD-окна поверх любых программ и игр. Скрытие по <code style="color: #fff; background: rgba(0,243,255,0.15); padding: 2px 6px;">Esc</code>.
     </div>
 
     <div style="padding: 12px; background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(0, 243, 255, 0.15);">
-      <strong style="color: var(--cyan, #00f3ff);">02. Универсальная телеметрия железа в реальном времени:</strong> двухъярусная системная панель в шапке чата, отображающая загрузку процессора (<code style="color: #fff;">CPU</code>), объём оперативной памяти (<code style="color: #fff;">RAM</code>), а также нагрузку на видеокарту (<code style="color: #fff;">GPU</code>) и видеопамять (<code style="color: #fff;">VRAM</code>) — работает на любых видеокартах (NVIDIA, AMD Radeon и встроенной графике) без сторонних утилит.
+      <strong style="color: var(--cyan, #00f3ff);">02. Фиксированная телеметрия (CPU / RAM / GPU / VRAM):</strong> закрепленная двухъярусная панель ресурсов в шапке окна для любых видеокарт (NVIDIA, AMD, Intel) без сторонних утилит.
     </div>
 
     <div style="padding: 12px; background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(0, 243, 255, 0.15);">
-      <strong style="color: var(--cyan, #00f3ff);">03. CLI-команды терминала (//) с живой неоновой подсветкой:</strong> управление системой прямо из строки ввода без траты токенов нейросети (<code style="color: var(--cyan, #00f3ff);">//помощь</code>, <code style="color: var(--cyan, #00f3ff);">//сводка рынка</code>, <code style="color: var(--cyan, #00f3ff);">//сейф</code>, <code style="color: var(--cyan, #00f3ff);">//тишина</code>, <code style="color: var(--cyan, #00f3ff);">//очистить</code>) с автоматической подсветкой синтаксиса при вводе <code style="color: #fff;">//</code> и локальным перехватом ошибочных команд.
+      <strong style="color: var(--cyan, #00f3ff);">03. CLI-команды через // с неоновой подсветкой:</strong> управление системой без расхода токенов (<code style="color: var(--cyan, #00f3ff);">//помощь</code>, <code style="color: var(--cyan, #00f3ff);">//сводка рынка</code>, <code style="color: var(--cyan, #00f3ff);">//сейф</code>, <code style="color: var(--cyan, #00f3ff);">//тишина</code>, <code style="color: var(--cyan, #00f3ff);">//память</code>, <code style="color: var(--cyan, #00f3ff);">//вбазу</code>, <code style="color: var(--cyan, #00f3ff);">//импорт</code>, <code style="color: var(--cyan, #00f3ff);">//бэкап</code>, <code style="color: var(--cyan, #00f3ff);">//восстановить</code>, <code style="color: var(--cyan, #00f3ff);">//очистить</code>).
+    </div>
+
+    <div style="padding: 12px; background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(0, 243, 255, 0.15);">
+      <strong style="color: var(--cyan, #00f3ff);">04. Долговременная RAG-память и перенос AES-256:</strong> зашифрованная база знаний на SQLite с мгновенным кэшем в RAM, поиском по датам, загрузкой многомегабайтных архивов (<code style="color: var(--cyan, #00f3ff);">//импорт</code>) и переносом на другой ПК по мастер-паролю (<code style="color: var(--cyan, #00f3ff);">//бэкап</code> / <code style="color: var(--cyan, #00f3ff);">//восстановить</code>).
+    </div>
+
+    <div style="padding: 12px; background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(0, 243, 255, 0.15);">
+      <strong style="color: var(--cyan, #00f3ff);">05. Drag & Drop и настройки генерации:</strong> перетаскивание документов, логов и кода в окно чата, а также ручная настройка параметров <code style="color: #fff;">Temperature</code> и <code style="color: #fff;">Top_P</code> прямо в панели <code style="color: #fff;">[CONFIG]</code>.
+    </div>
+
+    <div style="padding: 12px; background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(0, 243, 255, 0.15);">
+      <strong style="color: var(--cyan, #00f3ff);">06. Голосовой ввод [MIC]:</strong> распознавание речи через подключаемый STT API (протестировано на <strong>Yandex SpeechKit</strong>) с проверкой текста перед отправкой + поддержка системной диктовки Windows (<code style="color: #fff; background: rgba(0,243,255,0.15); padding: 2px 6px;">Win + H</code>).
     </div>
   </div>
+
+  <div style="margin-top: 16px; padding: 10px 12px; background: rgba(255, 193, 7, 0.06); border: 1px solid rgba(255, 193, 7, 0.3); font-size: 13px; color: #e6d598; line-height: 1.5;">
+    <strong>⚠️ Первый запуск в Windows:</strong> из-за отсутствия платной цифровой подписи Microsoft SmartScreen может показать предупреждение — нажмите <em>«Подробнее» → «Выполнить в любом случае»</em> или поставьте галочку <em>«Разблокировать»</em> в свойствах <code>.exe</code>.
+  </div>
+</div>
 </div>
     
     <section id="support" class="donate-card">
